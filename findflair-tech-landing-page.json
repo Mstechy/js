@@ -1,0 +1,398 @@
+{
+  "title": "FindFlair Tech Landing Page",
+  "type": "page",
+  "version": "1.0",
+  "page_settings": {},s
+  "content": [
+    {
+      "id": "hero-section",
+      "elType": "container",
+      "isInner": false,
+      "settings": {},
+      "elements": [
+        {
+          "id": "animated-headline",
+          "elType": "widget",
+          "widgetType": "animated-headline",
+          "settings": {
+            "before_text": "Welcome to FindFlair Tech:",
+            "after_text": "your online success.",
+            "style": "rotate",
+            "rotating_text": [
+              "Start",
+              "Grow",
+              "Host"
+            ]
+          }
+        },
+        {
+          "id": "hero-subtext",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Accelerate your hosting and growth journey with powerful, reliable solutions.</p>"
+          }
+        },
+        {
+          "id": "cta-button",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "Get Started Now",
+            "link": {
+              "url": "#"
+            },
+            "style": {
+              "color": "#ffffff",
+              "background_color": "#f58220",
+              "hover_color": "#ffffff",
+              "hover_background_color": "#e67300"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "features-section",
+      "elType": "container",
+      "elements": [
+        {
+          "id": "features-heading",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Why Choose FindFlair Tech",
+            "align": "center"
+          }
+        },
+        {
+          "id": "feature-1",
+          "elType": "container",
+          "elements": [
+            {
+              "id": "icon1",
+              "elType": "widget",
+              "widgetType": "icon",
+              "settings": {
+                "library": "solid",
+                "value": "fas fa-cogs",
+                "size": {
+                  "unit": "px",
+                  "size": 48
+                }
+              }
+            },
+            {
+              "id": "title1",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Reliable Hosting",
+                "align": "center"
+              }
+            },
+            {
+              "id": "desc1",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>99.9% uptime guarantees and fast servers.</p>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "feature-2",
+          "elType": "container",
+          "elements": [
+            {
+              "id": "icon2",
+              "elType": "widget",
+              "widgetType": "icon",
+              "settings": {
+                "library": "solid",
+                "value": "fas fa-chart-line",
+                "size": {
+                  "unit": "px",
+                  "size": 48
+                }
+              }
+            },
+            {
+              "id": "title2",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Scalable Solutions",
+                "align": "center"
+              }
+            },
+            {
+              "id": "desc2",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Grow your site easily with our flexible plans.</p>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "feature-3",
+          "elType": "container",
+          "elements": [
+            {
+              "id": "icon3",
+              "elType": "widget",
+              "widgetType": "icon",
+              "settings": {
+                "library": "solid",
+                "value": "fas fa-headset",
+                "size": {
+                  "unit": "px",
+                  "size": 48
+                }
+              }
+            },
+            {
+              "id": "title3",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "24/7 Support",
+                "align": "center"
+              }
+            },
+            {
+              "id": "desc3",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Expert help whenever you need it.</p>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "testimonials-section",
+      "elType": "container",
+      "elements": [
+        {
+          "id": "testimonials-heading",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "What Our Users Say",
+            "align": "center"
+          }
+        },
+        {
+          "id": "testimonial1",
+          "elType": "widget",
+          "widgetType": "testimonial",
+          "settings": {
+            "text": "<p>FindFlair Tech made launching my startup easy and affordable!</p>",
+            "name": "Jane Doe",
+            "title": "CEO, Startup Inc."
+          }
+        },
+        {
+          "id": "testimonial2",
+          "elType": "widget",
+          "widgetType": "testimonial",
+          "settings": {
+            "text": "<p>The support is fantastic. Highly recommend to any business.</p>",
+            "name": "John Smith",
+            "title": "Founder, TechCorp"
+          }
+        },
+        {
+          "id": "testimonial3",
+          "elType": "widget",
+          "widgetType": "testimonial",
+          "settings": {
+            "text": "<p>Reliable and scalable hosting \u2013 exactly what we needed.</p>",
+            "name": "Alice Johnson",
+            "title": "Web Developer"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pricing-section",
+      "elType": "container",
+      "elements": [
+        {
+          "id": "pricing-heading",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Pricing Plans",
+            "align": "center"
+          }
+        },
+        {
+          "id": "plan1",
+          "elType": "widget",
+          "widgetType": "price-table",
+          "settings": {
+            "title": "Starter",
+            "currency_symbol": "$",
+            "price": "9.99",
+            "period": "/mo",
+            "features": [
+              {
+                "text": "10 GB Storage"
+              },
+              {
+                "text": "1 Website"
+              },
+              {
+                "text": "Basic Support"
+              }
+            ],
+            "button_text": "Choose Plan",
+            "button_link": {
+              "url": "#"
+            }
+          }
+        },
+        {
+          "id": "plan2",
+          "elType": "widget",
+          "widgetType": "price-table",
+          "settings": {
+            "title": "Pro",
+            "currency_symbol": "$",
+            "price": "19.99",
+            "period": "/mo",
+            "features": [
+              {
+                "text": "50 GB Storage"
+              },
+              {
+                "text": "5 Websites"
+              },
+              {
+                "text": "Priority Support"
+              }
+            ],
+            "button_text": "Choose Plan",
+            "button_link": {
+              "url": "#"
+            }
+          }
+        },
+        {
+          "id": "plan3",
+          "elType": "widget",
+          "widgetType": "price-table",
+          "settings": {
+            "title": "Premium",
+            "currency_symbol": "$",
+            "price": "29.99",
+            "period": "/mo",
+            "features": [
+              {
+                "text": "Unlimited Storage"
+              },
+              {
+                "text": "Unlimited Websites"
+              },
+              {
+                "text": "Premium Support"
+              }
+            ],
+            "button_text": "Choose Plan",
+            "button_link": {
+              "url": "#"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "faq-section",
+      "elType": "container",
+      "elements": [
+        {
+          "id": "faq-heading",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Frequently Asked Questions",
+            "align": "center"
+          }
+        },
+        {
+          "id": "faq-accordion",
+          "elType": "widget",
+          "widgetType": "accordion",
+          "settings": {
+            "items": [
+              {
+                "title": "How does the affiliate program work?",
+                "description": "You earn a commission for each customer you refer."
+              },
+              {
+                "title": "Can I upgrade my plan later?",
+                "description": "Yes, you can upgrade or downgrade at any time."
+              },
+              {
+                "title": "Do you offer a money-back guarantee?",
+                "description": "We provide a 30-day money-back guarantee if you're not satisfied."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "contact-section",
+      "elType": "container",
+      "elements": [
+        {
+          "id": "contact-heading",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Get in Touch",
+            "align": "center"
+          }
+        },
+        {
+          "id": "contact-form",
+          "elType": "widget",
+          "widgetType": "form",
+          "settings": {
+            "submit_button_text": "Send Message",
+            "submit_button_size": "medium",
+            "fields": {
+              "name": {
+                "type": "text",
+                "label": "Name"
+              },
+              "email": {
+                "type": "email",
+                "label": "Email"
+              },
+              "message": {
+                "type": "textarea",
+                "label": "Message"
+              }
+            },
+            "actions": [
+              "email"
+            ],
+            "email": {
+              "to": "youremail@example.com",
+              "subject": "New Inquiry"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
